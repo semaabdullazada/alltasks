@@ -147,14 +147,15 @@
 
 //------------------------------------SUAL8
 
-// Console.Write("Tam eded daxil edin: ");
+
+// Console.Write("n tam ededi daxil edin: ");
 // int n = int.Parse(Console.ReadLine());
-// int result = 1;
-// for (int i = 1; i <= 10; i++)
+// int hasil = 1;
+// for(int i = 1; i <= 10; i++)
 // {
-// result=n*i;
+//     hasil=n*i;
+// Console.WriteLine($"{n} * {i} = {hasil}");
 // }
-// Console.WriteLine(result);
 
 
 //------------------------------------SUAL9
@@ -192,32 +193,56 @@
 
 //------------------------------------SUAL11
 
-
-
-// Console.Write("n ededini daxil edin: ");
+// Console.Write("telebe sayini daxil edin: ");
 // int n = int.Parse(Console.ReadLine());
+// int success = 0;
 // int fail = 0;
-// int Success = 0;
+
+
 // for (int i = 1; i <= n; i++)
 // {
 //     Console.Write($"{i}-ci telebenin balini daxil edin: ");
 //     int score = int.Parse(Console.ReadLine());
+
 //     while (score < 0 || score > 100)
 //     {
-//         Console.WriteLine("Bali 0-100 arasinda daxil edin");
-
-//         Console.Write($"{i}-ci telebenin balini daxil edin: ");
+//         Console.Write($"{i}-ci telebenin balini musbet daxil edin: ");
 //         score = int.Parse(Console.ReadLine());
 //     }
-//     if (score >= 51)
+
+//     if (score > 51)
 //     {
-//         Console.WriteLine($"{i}-ci telebe imtahandan kecdi");
-//         Success++;
+//         success++;
 //     }
 //     else
 //     {
-//         Console.WriteLine($"{i}-ci telebe imtahandan kesildi");
 //         fail++;
 //     }
+
 // }
-// Console.WriteLine($"Kecen telebe sayi: {Success}, Kesilen teleb sayi: {fail}");
+// Console.WriteLine($"Kecenlerin sayi: {success},Kesilenlerin sayi {fail}");
+
+
+//------------------------------------SUAL12
+
+
+// Console.Write("say daxil edin: ");
+// int count = int.Parse(Console.ReadLine());
+// int sum = 0;
+// if (count > 0)
+// {
+//     for (int i = 1; i <= count; i++)
+//     {
+//         Console.Write($"{i}-ci ededi daxil edin: ");
+//         int number = int.Parse(Console.ReadLine());
+//         if (number > 0 && number % 2 == 0)
+//         {
+//             sum += number;
+//         }
+//     }
+//     Console.WriteLine($"Musbet ededlerin cemi: {sum}");
+// }
+// else
+// {
+//     Console.WriteLine($"{count} Musbet eded olmalidir");
+// }
