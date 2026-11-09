@@ -12,3 +12,4 @@ C:\Users\HP\Desktop\alltasks\flowcharts\obj\Debug\net10.0\refint\flowcharts.dll
 C:\Users\HP\Desktop\alltasks\flowcharts\obj\Debug\net10.0\flowcharts.pdb
 C:\Users\HP\Desktop\alltasks\flowcharts\obj\Debug\net10.0\flowcharts.genruntimeconfig.cache
 C:\Users\HP\Desktop\alltasks\flowcharts\obj\Debug\net10.0\ref\flowcharts.dll
+C:\Users\HP\Desktop\alltasks\flowcharts\obj\Debug\net10.0\flowcharts.sourcelink.json

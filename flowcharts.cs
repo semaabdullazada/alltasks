@@ -12,15 +12,15 @@
 // ------------------------------------2
 
 
-#region SUAL2
+// #region SUAL2
 
-int width = 8;
-int height = 12;
-int P = 2 * (width + height);
-int S = width * height;
+// int width = 8;
+// int height = 12;
+// int P = 2 * (width + height);
+// int S = width * height;
 
-Console.WriteLine($"Ucbucagin perimetri: {P} ve Sahesi {S}-dir");
-#endregion
+// Console.WriteLine($"Ucbucagin perimetri: {P} ve Sahesi {S}-dir");
+// #endregion
 
 
 // ------------------------------------3
