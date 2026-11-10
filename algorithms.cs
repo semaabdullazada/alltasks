@@ -29,7 +29,7 @@
 // int b = 1;
 // int sum = 0;
 // int c;
-// Console.WriteLine("Musbet eded daxil edin");
+// Console.WriteLine("Musbet eded daxil edin: ");
 // int n = int.Parse(Console.ReadLine());
 
 // if (n > 0)
