@@ -123,3 +123,7 @@
 
 //     }
 // }
+// if (attempt == 4)
+// {
+//     Console.WriteLine("Girisiniz bloklandi");
+// }
