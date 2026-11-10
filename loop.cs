@@ -52,7 +52,7 @@
 // Console.Write("Imtahan balinizi daxil edin: ");
 // int score = int.Parse(Console.ReadLine());
 
-// if(score>0 && score <= 100)
+// if(score>=0 && score <= 100)
 // {
 //     if(score>51){
 //     Console.WriteLine("Kechdi");

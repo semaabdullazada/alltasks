@@ -29,7 +29,7 @@
 // int b = 1;
 // int sum = 0;
 // int c;
-// Console.WriteLine("Musbet eded daxil edin");
+// Console.Write("Musbet eded daxil edin: ");
 // int n = int.Parse(Console.ReadLine());
 
 // if (n > 0)
@@ -46,4 +46,80 @@
 // else
 // {
 //     Console.WriteLine("Musbet eded daxil edin");
+// }
+
+
+// ------------------------SUAL10
+
+
+// Console.Write("Daxil edilecek sayi: ");
+// int n = int.Parse(Console.ReadLine());
+// if(n>0){
+// int[] arr = new int[n];
+// for (int i = 0; i < n; i++)
+// {
+//     Console.Write($"{i + 1}ci eded: ");
+//     int num = int.Parse(Console.ReadLine());
+//     arr[i] = num;
+// }
+// int max=arr[0];
+// for (int i = 1; i < n; i++)
+// {
+//     if (arr[i] > max)
+//     {
+//         max = arr[i];
+//     }
+// }
+//     Console.WriteLine($"Siradaki en boyuk eded: {max}");
+// }
+// else
+// {
+//     Console.Write("Msubet eded daxil edin");
+// }
+
+// ------------------------SUAL11
+// int say = 0;
+// int sum = 0;
+
+
+// while (sum <= 100)
+// {
+//     Console.Write("Eded daxil edin: ");
+//     int n = int.Parse(Console.ReadLine());
+//     if (n > 0)
+//     {
+//         sum += n;
+//         say++;
+
+//     }
+//     else
+//     {
+//         Console.Write("Musbet eded daxil edin. ");
+//     }
+// }
+
+// Console.WriteLine($"Eded 100-u kecdi, cem: {sum}");
+// Console.WriteLine($"Daxil olunan edelerin sayi: {say}");
+
+
+// ------------------------SUAL12
+
+// int attempt=1;
+// string password = "Code123";
+
+// while (attempt <4)
+// {
+//     Console.Write("Parolu daxil edin: ");
+//     string input = Console.ReadLine();
+//     if (input == password)
+//     {
+//         Console.WriteLine("Giris ugurludur");
+//         break;
+//     }
+//     else
+//     {
+//         Console.WriteLine($"{3-attempt} cehdiniz qaldi. Yeniden yoxlayin");
+//         attempt++;
+
+//     }
 // }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("flowcharts")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2d8bbce3a927ef59dec496ff2db94eade296106")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78fd6e6480f95c097e75197f3a798914e4fe4b91")]
 [assembly: System.Reflection.AssemblyProductAttribute("flowcharts")]
 [assembly: System.Reflection.AssemblyTitleAttribute("flowcharts")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

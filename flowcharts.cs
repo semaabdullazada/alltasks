@@ -19,7 +19,7 @@
 // int P = 2 * (width + height);
 // int S = width * height;
 
-// Console.WriteLine($"Ucbucagin perimetri: {P} ve Sahesi {S}-dir");
+// Console.WriteLine($"Duzbucaglinin perimetri: {P} ve Sahesi {S}-dir");
 // #endregion
 
 
