@@ -29,11 +29,7 @@
 // int b = 1;
 // int sum = 0;
 // int c;
-<<<<<<< HEAD
 // Console.Write("Musbet eded daxil edin: ");
-=======
-// Console.WriteLine("Musbet eded daxil edin: ");
->>>>>>> 3dff3bc7a9cd8c35f288d9fc5e37e305e1cb3c01
 // int n = int.Parse(Console.ReadLine());
 
 // if (n > 0)
@@ -51,7 +47,6 @@
 // {
 //     Console.WriteLine("Musbet eded daxil edin");
 // }
-<<<<<<< HEAD
 
 
 // ------------------------SUAL10
@@ -128,5 +123,3 @@
 
 //     }
 // }
-=======
->>>>>>> 3dff3bc7a9cd8c35f288d9fc5e37e305e1cb3c01
